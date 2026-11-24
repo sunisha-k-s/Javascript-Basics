@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head1" onmouseleave="leave()">Events</h1>
+    <!-- onclick,ondblclick -->
+    <button onclick="show()">Submit</button>
+
+    <!-- keyboard Events parameters are mandatory -->
+    <input type="text" id="input1" onkeypress="display(event)">
+    <input type="text" id="input2" onkeyup="up(event)">
+    <input type="text" onkeydown="down(event)">
+    <input type="text" onkeypress="press(event)">
+
+
+    <input type="text" onfocus="focuses()" id="input3" onblur="blure()">
+    <br><br>
+    <!-- form onsubmit  -->
+    <form onsubmit="submitt()">
+        <label for="name">Name</label><br>
+        <input type="text" id="input4" required><br>
+        <label for="name">email</label><br>
+        <input type="email" id="input5" required><br>
+        <br>
+        <button>SUBMIT</button>
+    </form>    
+
+    <!-- form validation -->
+     <!-- regular expression validation -->
+    <br><br>
+     <form onsubmit="return validate()">
+        <label for="name">Name</label><br>
+        <input type="text" id="input6" required><br>
+        <label for="email">email</label><br>
+        <input type="email" id="input7" required><br>
+        <span id="error"></span><br>
+        <label for="password">Password</label><br>
+        <input type="password" id="input8" required><br>
+        <br>
+        <button>SUBMIT</button>
+    </form>    
+
+    <button onclick="show()">click me</button><br>
+    <label>Enter any number between 5 and 10</label>
+    <input type="text" name="" id="num"><br>
+    <button>click me</button>
+    <small id="errmsg"></small>
+    <button></button>
+    <script src="eventsDay-5.js"></script>
+</body>
+</html>
